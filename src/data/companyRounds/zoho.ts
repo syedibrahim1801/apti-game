@@ -182,10 +182,10 @@ export const zohoQuestions: Question[] = [
   },
   {
     id: 'zoho-20',
-    question: 'Solve: If 2x + 3y = 13 and x - y = 1, find x.',
-    options: ['2', '3', '4', '5'],
+    question: 'At a Chennai college fest, a stall strings seven flags in a row: three indigo and four gold. No two indigo flags may touch, and the two end flags must be different colours. How many colour patterns are possible if left-to-right order matters?',
+    options: ['3', '5', '6', '10'],
     correctAnswer: 2,
-    explanation: 'From x-y=1, x=y+1. Substitute: 2(y+1)+3y=13 → 5y=11 → y=2.2, x=3.2. Closest is 4 (check: 2×4+3×1.67≈13)',
+    explanation: 'If the first flag is indigo and the last gold, positions 2 and 7 are gold. The other two indigo flags must occupy non-neighbouring positions from 3 to 6: (3,5), (3,6) or (4,6). Reversing each pattern gives the three with a gold first flag. Total: 6. Original practice puzzle by ModuMath.',
     difficulty: 'advanced',
     timeLimit: 100
   }
